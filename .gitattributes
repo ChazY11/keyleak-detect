@@ -1,0 +1,15 @@
+# 统一用 LF，Windows 用户 checkout 时也不转换
+* text=auto eol=lf
+
+*.py   text eol=lf
+*.md   text eol=lf
+*.toml text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.txt  text eol=lf
+
+# 二进制
+*.png  binary
+*.jpg  binary
+*.zip  binary
+*.whl  binary
